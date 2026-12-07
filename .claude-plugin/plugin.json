@@ -1,0 +1,25 @@
+{
+  "name": "wix",
+  "displayName": "Wix: AI website builder & custom domains",
+  "description": "Create a professional website from a prompt, or bring a site you built with code or another AI tool and publish it with reliable hosting and your own domain. Then run your business from the same place: sell products and take payments, schedule appointments, manage events, keep track of your customers, and update your content and forms, all just by asking the chat. From a landing page to a full online business, Wix gets you online in minutes and helps you grow.",
+  "version": "1.43.0",
+  "author": {
+    "name": "Wix",
+    "url": "https://dev.wix.com"
+  },
+  "homepage": "https://dev.wix.com/docs/api-reference/articles/ai-tools/about-wix-skills",
+  "repository": "https://github.com/wix/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.wix.com/about/privacy",
+  "keywords": ["wix", "wix-cli", "wix-mcp", "wix-apps", "wix headless", "site", "sites", "website", "websites", "web", "webpage", "create a website", "build a website", "design a website", "website builder", "ai website builder", "no-code website builder", "site builder", "landing page", "small business website", "professional website", "domain", "domains", "domain name", "custom domain", "connect domain", "buy a domain", "hosting", "web hosting", "frontend", "headless", "headless website", "headless cms", "connect frontend", "web app", "cms", "content management", "rest api", "sdk", "store", "online store", "shop", "ecommerce", "ecommerce website", "sell online", "shopping cart", "checkout", "product catalog", "booking", "bookings", "booking website", "service business website", "appointment", "appointments", "schedule", "scheduling", "calendar booking", "restaurant", "restaurants", "restaurant website", "online ordering", "food menu", "table reservations", "event", "events", "event website", "tickets", "sell tickets", "rsvp", "blog", "blogs", "blog website", "portfolio", "portfolio website", "photography website", "gallery", "membership", "members", "member portal", "subscription", "pricing plans", "paywall", "form", "forms", "contact form", "invoicing", "invoices", "payments", "payment links", "html", "backend"],
+  "skills": [
+    "./skills/wix-design-system",
+    "./skills/wix-app",
+    "./skills/wix-manage",
+    "./skills/wix-headless-kit",
+    "./skills/wix-docs",
+    "./skills/wix-studio-two",
+    "./skills/wix-readme"
+  ],
+  "mcpServers": "./.mcp.json"
+}
